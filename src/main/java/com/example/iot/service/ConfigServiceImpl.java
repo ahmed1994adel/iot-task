@@ -43,7 +43,7 @@ public class ConfigServiceImpl implements ConfigService {
             }
             catch (Exception e){
                 log.error("error in config device on DB: "+e);
-                resp = new Response("error in remove device on DB, please check logs",500,null);
+                resp = new Response("error in configure device on DB, please check logs",500,null);
             }
 
         }else{

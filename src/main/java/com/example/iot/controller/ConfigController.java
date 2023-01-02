@@ -26,7 +26,7 @@ public class ConfigController {
     @Autowired
     ConfigService configService;
 
-    @Operation(summary = "config device ", description = "", tags = { "Devices" })
+    @Operation(summary = "config device ", description = "", tags = { "Config" })
     @ApiResponses(value = {
             @ApiResponse(responseCode = "200", description = "success"),
             @ApiResponse(responseCode = "500", description = "Error in saving")
@@ -51,7 +51,7 @@ public class ConfigController {
         }
         catch (Exception e){
 
-            log.error("error in add device: "+e);
+            log.error("error in config device: "+e);
             resp = new Response("INTERNAL_SERVER_ERROR",500,null);
             return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(resp);
         }

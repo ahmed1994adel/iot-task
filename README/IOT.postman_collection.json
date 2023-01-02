@@ -1,0 +1,151 @@
+{
+	"info": {
+		"_postman_id": "487af213-2157-4898-8e57-062535f37b33",
+		"name": "IOT",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Add",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 0,\r\n  \"status\": \"READY\",\r\n  \"temperature\": -1,\r\n  \"unique_code\": 1596147\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:2030/api/v1/device/add",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "2030",
+					"path": [
+						"api",
+						"v1",
+						"device",
+						"add"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "List",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 0,\r\n  \"status\": \"READY\",\r\n  \"temperature\": -1,\r\n  \"unique_code\": 1596147\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:2030/api/v1/device/list",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "2030",
+					"path": [
+						"api",
+						"v1",
+						"device",
+						"list"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": 6,\r\n    \"status\": \"READY\",\r\n    \"temperature\": -1,\r\n    \"unique_code\": 1596141\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:2030/api/v1/device/update",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "2030",
+					"path": [
+						"api",
+						"v1",
+						"device",
+						"update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Remove",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:2030/api/v1/device/remove/0",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "2030",
+					"path": [
+						"api",
+						"v1",
+						"device",
+						"remove",
+						"0"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Config",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:2030/api/v1/config/DCS/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "2030",
+					"path": [
+						"api",
+						"v1",
+						"config",
+						"DCS",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
